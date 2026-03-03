@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Style Shop | Branded Dresses, Jewelry & Shoes</title>
+    <meta name="description"
+        content="Shop the latest branded dresses, premium jewelry, and stylish shoes at The Style Shop. Professional e-commerce experience.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">THE STYLE SHOP</div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search in The Style Shop...">
+                <div class="search-bar-actions">
+                    <button class="search-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                    <div class="search-divider"></div>
+                    <div class="icons">
+                        <span class="icon" id="cart-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="9" cy="21" r="1"></circle>
+                                <circle cx="20" cy="21" r="1"></circle>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                            </svg>
+                        </span>
+                        <span class="icon" id="user-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pay-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                    <line x1="2" y1="10" x2="22" y2="10"></line>
+                </svg>
+                <span>Pay</span>
+            </div>
+
+            <div class="contact-btn-nav" id="contact-nav-trigger" title="Contact Us">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-13.5 8.38 8.38 0 0 1 3.8.9L22 2l-2 5z">
+                    </path>
+                </svg>
+            </div>
+
+            <div class="flag-box" id="region-toggle">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg" alt="Pakistan Flag"
+                    class="nav-flag">
+            </div>
+
+            <!-- Admin management button removed as per user request -->
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <span class="hero-subtitle">PREMIUM COLLECTION</span>
+            <h1>Elevate Your Style</h1>
+            <div class="hero-divider"></div>
+            <p>Discover the finest collection of branded dresses, exquisite jewelry, and premium footwear.</p>
+            <a href="#products" class="btn btn-primary">Shop Now</a>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <section class="categories container">
+        <div class="category-card" id="cat-dresses">
+            <div class="overlay">
+                <h2>Dresses</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-jewelry">
+            <div class="overlay">
+                <h2>Jewelry</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-shoes">
+            <div class="overlay">
+                <h2>Shoes</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-bags">
+            <div class="overlay">
+                <h2>Bags</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-heels">
+            <div class="overlay">
+                <h2>Heels</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-mobile-cover">
+            <div class="overlay">
+                <h2>Mobile Covers</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-cosmetic">
+            <div class="overlay">
+                <h2>Cosmetics</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-headphones">
+            <div class="overlay">
+                <h2>Headphones</h2>
+            </div>
+        </div>
+        <div class="category-card" id="cat-watches">
+            <div class="overlay">
+                <h2>Watches</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Collection Gallery (Initially Hidden) -->
+    <section id="brand-collection" class="brand-collection container" style="display: none;">
+        <div class="collection-header">
+            <button id="close-collection" class="modal-back" title="Back to Categories">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+            </button>
+            <h2 id="selected-brand-name">Brand Name</h2>
+            <div class="collection-actions">
+                <button id="add-item-direct" class="btn btn-secondary btn-sm">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Add Item
+                </button>
+            </div>
+        </div>
+        <div class="product-grid" id="brand-products">
+            <!-- Products will be injected here or shown based on selection -->
+        </div>
+    </section>
+
+
+
+    <!-- Login Modal (Daraz Style) -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="login-header">
+                <h3>Welcome to The Style Shop!</h3>
+                <p>Please login to continue your order.</p>
+            </div>
+
+            <div class="social-login">
+                <button class="btn btn-google">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google">
+                    Continue with Google
+                </button>
+            </div>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="example@mail.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Min. 6 characters" required>
+                </div>
+                <div class="form-footer">
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-login">LOG IN</button>
+            </form>
+
+            <div class="signup-link">
+                New member? <a href="#">Register here</a>.
+            </div>
+        </div>
+    </div>
+
+    <!-- Wallet Modal -->
+    <div id="wallet-modal" class="modal">
+        <div class="modal-content wallet-content">
+            <span class="close-wallet">&times;</span>
+            <div class="wallet-header">
+                <div class="wallet-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4"></path>
+                        <path d="M4 6v12c0 1.1.9 2 2 2h14v-4"></path>
+                        <path d="M18 12a2 2 0 0 0-2 2c0 1.1.9 2 2 2h4v-4h-4z"></path>
+                    </svg>
+                </div>
+                <h3>My Wallet Balance</h3>
+                <div class="balance-amount">Rs. 15,250.00</div>
+            </div>
+
+            <div class="wallet-actions">
+                <button class="wallet-btn deposit-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    Deposit Money
+                </button>
+                <button class="wallet-btn history-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="12 8 12 12 14 14"></polyline>
+                        <path d="M3.05 11a9 9 0 1 1 .45 4m-.5 5v-5h5"></path>
+                    </svg>
+                    Transaction History
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Region Modal -->
+    <div id="region-modal" class="modal">
+        <div class="modal-content region-content">
+            <span class="close-region">&times;</span>
+            <div class="region-header">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg" alt="Pakistan Flag"
+                    class="modal-flag">
+                <h3>Regional Settings</h3>
+            </div>
+            <div class="region-info">
+                <div class="info-row">
+                    <span class="label">Country</span>
+                    <span class="value">Pakistan</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Currency</span>
+                    <span class="value">PKR</span>
+                </div>
+                <div class="info-row language-row" id="language-trigger">
+                    <span class="label">Language</span>
+                    <div class="value-with-arrow">
+                        <span class="value" id="current-lang">English</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </div>
+                </div>
+                <div class="language-options" id="language-options">
+                    <div class="lang-option" data-lang="Urdu">Urdu</div>
+                    <div class="lang-option active" data-lang="English">English</div>
+                    <div class="lang-option" data-lang="Chinese">Chinese</div>
+                </div>
+            </div>
+            <button class="btn save-settings-btn" id="save-settings">Save Settings</button>
+        </div>
+    </div>
+
+    <!-- Contact Us Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content contact-content">
+            <span class="close-modal" id="close-contact">&times;</span>
+            <div class="modal-header">
+                <h2>Contact Us</h2>
+                <p>We'd love to hear from you!</p>
+            </div>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="contact-name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="contact-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="contact-message" rows="4" placeholder="How can we help?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Widget -->
+    <div class="whatsapp-widget">
+        <div class="whatsapp-button" id="whatsapp-btn">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.171.824-.312.045-.633.059-1.077-.101-2.001-.722-3.303-2.766-3.403-2.899-.1-.133-.746-.991-.746-1.895 0-.904.475-1.348.644-1.536.169-.188.423-.231.564-.231.141 0 .282 0 .408.006.135.006.315-.051.493.376.183.438.62.1.62.1s.145-.355.334-.731c.158-.316.316-.274.528-.133.212.141 1.341.666 1.637.818.296.152.493.225.564.35.071.125.071.726-.225 1.139z" />
+                <path
+                    d="M12.059 2.25c-5.376 0-9.75 4.374-9.75 9.75 0 2.187.725 4.214 1.96 5.856L2.25 21.75l4.041-2.01c1.657 1.251 3.711 1.997 5.946 2.01h.001c5.376 0 9.75-4.374 9.75-9.75 0-5.376-4.374-9.75-9.75-9.75zm.116 17.15c-1.928.002-3.818-.517-5.466-1.49l-.392-.232-2.31 1.15.586-2.143-.255-.405a7.864 7.864 0 0 1-1.201-4.22c.002-4.331 3.527-7.854 7.86-7.854 2.1.001 4.072.82 5.556 2.306a7.81 7.81 0 0 1 2.301 5.556c-.002 4.333-3.527 7.856-7.859 7.856z" />
+            </svg>
+        </div>
+        <div class="whatsapp-chat" id="whatsapp-chat">
+            <div class="chat-header">
+                <div class="chat-info">
+                    <div class="chat-avatar">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg" alt="Admin">
+                    </div>
+                    <div>
+                        <h4>The Style Shop</h4>
+                        <p>Typically replies in minutes</p>
+                    </div>
+                </div>
+                <span class="chat-close" id="chat-close">&times;</span>
+            </div>
+            <div class="chat-body">
+                <div class="chat-message">
+                    <p>Hi! Welcome to The Style Shop<br>How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <a href="https://wa.me/923224656131" target="_blank" class="chat-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.171.824-.312.045-.633.059-1.077-.101-2.001-.722-3.303-2.766-3.403-2.899-.1-.133-.746-.991-.746-1.895 0-.904.475-1.348.644-1.536.169-.188.423-.231.564-.231.141 0 .282 0 .408.006.135.006.315-.051.493.376.183.438.62.1.62.1s.145-.355.334-.731c.158-.316.316-.274.528-.133.212.141 1.341.666 1.637.818.296.152.493.225.564.35.071.125.071.726-.225 1.139z" />
+                    </svg>
+                    Start Chat
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="brand-modal" class="modal">
+        <div class="modal-content brand-selection-content">
+            <span class="close-brand">&times;</span>
+            <div class="brand-header">
+                <button class="modal-back" id="back-to-categories">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                </button>
+                <h3>Select a Brand</h3>
+                <p>Choose your favorite brand to explore their latest collection</p>
+            </div>
+            <div class="brand-grid">
+                <div class="brand-item" data-brand="Khaadi">
+                    <div class="brand-logo-placeholder">K</div>
+                    <span>Khaadi</span>
+                </div>
+                <div class="brand-item" data-brand="Sapphire">
+                    <div class="brand-logo-placeholder">S</div>
+                    <span>Sapphire</span>
+                </div>
+                <div class="brand-item" data-brand="Maria.B">
+                    <div class="brand-logo-placeholder">M</div>
+                    <span>Maria.B</span>
+                </div>
+                <div class="brand-item" data-brand="Gul Ahmed">
+                    <div class="brand-logo-placeholder">G</div>
+                    <span>Gul Ahmed</span>
+                </div>
+                <div class="brand-item" data-brand="Sana Safinaz">
+                    <div class="brand-logo-placeholder">SS</div>
+                    <span>Sana Safinaz</span>
+                </div>
+                <div class="brand-item" data-brand="Alkaram Studio">
+                    <div class="brand-logo-placeholder">A</div>
+                    <span>Alkaram</span>
+                </div>
+                <div class="brand-item" data-brand="Hafiz Art">
+                    <div class="brand-logo-placeholder">HA</div>
+                    <span>Hafiz Art</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Modal -->
+    <div id="admin-modal" class="modal">
+        <div class="modal-content admin-content">
+            <span class="close-admin">&times;</span>
+            <div class="admin-header">
+                <h3>Product Management</h3>
+                <p>Add new products to your collection using online images.</p>
+            </div>
+            <form id="add-product-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Target Category</label>
+                        <input type="text" id="prod-category" readonly class="readonly-input">
+                    </div>
+                    <div class="form-group">
+                        <label>Brand Name</label>
+                        <input type="text" id="prod-brand-input" list="existing-brands"
+                            placeholder="e.g. Premium Selection" required>
+                        <datalist id="existing-brands">
+                            <option value="Premium Jewelry">
+                        </datalist>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <div class="payment-methods official-branding">
+                        <div class="payment-method-item" data-method="EasyPaisa">
+                            <div class="payment-icon easypaisa-official">
+                                <img src="easypaisa logo.png" alt="EasyPaisa">
+                            </div>
+                            <span>EasyPaisa</span>
+                        </div>
+                        <div class="payment-method-item" data-method="JazzCash">
+                            <div class="payment-icon jazzcash-official">
+                                <img src="jazzcash logo.png" alt="JazzCash">
+                            </div>
+                            <span>JazzCash</span>
+                        </div>
+                        <input type="hidden" id="prod-payment-method" value="">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Cash Slip Pic</label>
+                    <div class="upload-container">
+                        <input type="url" id="prod-slip-url" placeholder="Paste slip image link here..."
+                            class="flex-input">
+                        <button type="button" class="camera-btn" id="camera-trigger" title="Upload from Gallery">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z">
+                                </path>
+                                <circle cx="12" cy="13" r="4"></circle>
+                            </svg>
+                        </button>
+                        <input type="file" id="prod-slip-file" accept="image/*" style="display: none;">
+                    </div>
+                </div>
+
+                <!-- Product Image field removed as per user request -->
+                <button type="submit" class="btn btn-primary btn-full">ADD PRODUCT</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
